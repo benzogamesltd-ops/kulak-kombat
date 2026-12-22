@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Kulak Kombat",
   "short_name": "Kulak Kombat",
-  "description": "Сатирический файтинг: 10 героев, 10 бойцов Батьки, Мировой тур по 10 странам, серии ударов, щиты и магазин.",
+  "description": "Сатирический 3D-файтинг: 10 героев, 10 бойцов Батьки, Мировой тур по 10 странам, серии ударов, щиты и магазин.",
   "lang": "ru",
   "dir": "ltr",
   "start_url": "./?source=pwa",
@@ -10,8 +10,8 @@
   "display": "fullscreen",
   "display_override": ["fullscreen", "standalone"],
   "orientation": "any",
-  "background_color": "#0f1a24",
-  "theme_color": "#0f1a24",
+  "background_color": "#8a0c20",
+  "theme_color": "#8a0c20",
   "categories": ["games", "entertainment"],
   "icons": [
     { "src": "icons/icon-192-v2.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
@@ -19,8 +19,12 @@
     { "src": "icons/maskable-512-v2.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "screenshots": [
-    { "src": "screenshots/phone-1.png", "sizes": "390x780", "type": "image/png", "form_factor": "narrow", "label": "Бой: удар локтем" },
-    { "src": "screenshots/phone-2.png", "sizes": "390x780", "type": "image/png", "form_factor": "narrow", "label": "Начало боя" },
-    { "src": "screenshots/wide-1.png", "sizes": "1400x820", "type": "image/png", "form_factor": "wide", "label": "Мировой тур: Париж" }
+    { "src": "screenshots/phone-title.jpg", "sizes": "780x1600", "type": "image/jpeg", "form_factor": "narrow", "label": "Главный экран" },
+    { "src": "screenshots/phone-select.jpg", "sizes": "780x1600", "type": "image/jpeg", "form_factor": "narrow", "label": "Выбор бойца" },
+    { "src": "screenshots/phone-fight.jpg", "sizes": "780x1600", "type": "image/jpeg", "form_factor": "narrow", "label": "Бой" },
+    { "src": "screenshots/phone-vs.jpg", "sizes": "780x1600", "type": "image/jpeg", "form_factor": "narrow", "label": "Искра против Батьки" },
+    { "src": "screenshots/wide-title.jpg", "sizes": "1366x768", "type": "image/jpeg", "form_factor": "wide", "label": "Главный экран" },
+    { "src": "screenshots/wide-fight.jpg", "sizes": "1366x768", "type": "image/jpeg", "form_factor": "wide", "label": "Бой с Батькой Усачом" },
+    { "src": "screenshots/wide-vs.jpg", "sizes": "1366x768", "type": "image/jpeg", "form_factor": "wide", "label": "Искра против Батьки" }
   ]
 }
