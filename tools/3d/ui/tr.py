@@ -1,5 +1,11 @@
 # новые строки: ru -> [be,en,de,pl,uk,it,es,fr]
 TR={
+'Высокая':['Высокая','High','Hoch','Wysoka','Висока','Alta','Alta','Haute'],
+'Быстрая':['Хуткая','Fast','Schnell','Szybka','Швидка','Veloce','Rápida','Rapide'],
+'Видеокарта в браузере выключена. Включи аппаратное ускорение, и бойцы станут объёмными.':['Відэакарта ў браўзеры выключана. Уключы апаратнае паскарэнне, і байцы стануць аб’ёмнымі.','Your browser is not using the graphics card. Turn on hardware acceleration to see the fighters in 3D.','Der Browser nutzt die Grafikkarte nicht. Schalte die Hardwarebeschleunigung ein, dann siehst du die Kämpfer in 3D.','Przeglądarka nie używa karty graficznej. Włącz akcelerację sprzętową, a zobaczysz wojowników w 3D.','Браузер не використовує відеокарту. Увімкни апаратне прискорення, і бійці стануть об’ємними.','Il browser non usa la scheda grafica. Attiva l’accelerazione hardware per vedere i lottatori in 3D.','El navegador no usa la tarjeta gráfica. Activa la aceleración por hardware para ver a los luchadores en 3D.','Le navigateur n’utilise pas la carte graphique. Active l’accélération matérielle pour voir les combattants en 3D.'],
+'Загружаю бойцов':['Загружаю байцоў','Loading fighters','Kämpfer werden geladen','Wczytuję wojowników','Завантажую бійців','Carico i lottatori','Cargando luchadores','Chargement des combattants'],
+'Нет связи. Пробую ещё раз':['Няма сувязі. Спрабую яшчэ раз','No connection. Trying again','Keine Verbindung. Neuer Versuch','Brak połączenia. Próbuję ponownie','Немає звʼязку. Пробую ще раз','Nessuna connessione. Riprovo','Sin conexión. Reintentando','Pas de connexion. Nouvel essai'],
+'Фоны и предметы':['Фоны і прадметы','Backgrounds and items','Hintergründe und Gegenstände','Tła i przedmioty','Фони та предмети','Sfondi e oggetti','Fondos y objetos','Décors et objets'],
 '10 боёв до Батьки Усача':['10 баёў да Бацькі Вусача','10 fights to Daddy Moustache','10 Kämpfe bis Väterchen Schnauzbart','10 walk do Baćki Wąsacza','10 боїв до Батьки Вусаня','10 incontri fino a Papà Baffone','10 combates hasta Papá Bigotes',"10 combats jusqu'à Papa Moustache"],
 'Звук':['Гук','Sound','Ton','Dźwięk','Звук','Audio','Sonido','Son'],
 'В бой':['У бой','Fight','Kämpfen','Do walki','У бій','Combatti','¡A pelear!','Au combat'],

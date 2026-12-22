@@ -4,6 +4,9 @@ Kulak Kombat: чужие материалы в папке assets
   Основа: MakeHuman, лицензия CC0 1.0 (http://www.makehumancommunity.org/).
   Лица, форма, головные уборы, оружие, броня и полы арен сделаны для этой игры.
 
+Фоны арен (assets/a) и фото предметов (assets/s)
+  Созданы для этой игры нейросетью в Canva. Это не фотографии реальных мест.
+
 Движения (assets/anim.json)
   The data used in this project was obtained from mocap.cs.cmu.edu.
   The database was created with funding from NSF EIA-0196217.

@@ -1,0 +1,1 @@
+cd /home/claude/k3 && npx esbuild rt.js --bundle --format=iife --global-name=G3 --minify --outfile=build/kk3d.js --log-level=error && cp build/kk3d.js build/anim.json build/crowd.json /home/claude/kulak-kombat/assets/ && python3 ui/build.py

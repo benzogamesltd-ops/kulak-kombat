@@ -1,8 +1,8 @@
 // Офлайн-режим Kulak Kombat. Оболочка (страница, иконки) обновляется из сети,
 // 3D-файлы берутся из кэша: их версия записана в адресе (?v=…).
-const SHELL = 'kk-v5-6869826', ASSETS = 'kk-assets-6869826';
+const SHELL = 'kk-v5-a965554', ASSETS = 'kk-assets-a965554';
 const CORE = ['./', './index.html', './manifest.webmanifest?v=4', './icons/icon-192-v2.png', './icons/icon-512-v2.png', './icons/maskable-512-v2.png'];
-const HEAD = ['assets/kk3d.js?v=6869826', 'assets/anim.json?v=6869826', 'assets/f/x9c.woff2', 'assets/f/x9l.woff2', 'assets/f/sc.woff2', 'assets/f/sl.woff2'];
+const HEAD = ['assets/kk3d.js?v=a965554', 'assets/anim.json?v=a965554', 'assets/f/x9c.woff2', 'assets/f/x9l.woff2', 'assets/f/sc.woff2', 'assets/f/sl.woff2'];
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
